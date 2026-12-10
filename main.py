@@ -9,12 +9,11 @@ check-ins. Runs with no network, Python 3.13, 60 seconds.
 from pathlib import Path
 
 SENTENCE = (
-    # The streak mechanic: reward consecutive daily check-ins with a
-    # 7-day multiplier that doubles the rarity points of the next badge,
-    # and make the competition visible with a live streak rank.
-    "Add a 7-day streak multiplier that doubles the rarity points of the "
-    "next badge for every consecutive daily check-in, and show each "
-    "minter's live streak rank on the mint page."
+    # The streak itself becomes the mint: 7 consecutive daily check-ins
+    # unlock a limited-edition badge that can only be minted on day 7.
+    "Seven consecutive daily check-ins unlock a limited-edition streak "
+    "badge that can only be minted on the seventh day, so the streak "
+    "itself becomes the next badge."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
